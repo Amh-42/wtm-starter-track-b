@@ -1,0 +1,615 @@
+order_id,date,branch,waiter,item,qty,price,payment
+1015,Oct 01 2026,Piassa,Dawit,Pasta,1,150,Cash
+1007,2026-10-01,Bole,Abel,Buna,1,40,Cash
+1010,2026-10-01,Bole,Abel,Shai,1,25,Cash
+1024,Oct 01 2026,Bole,Hana,Avocado juice,2,90,Cash
+1028,01-10-2026,Bole,Hana,SHIRO,1,120,MOBILE MONEY 
+1038,2026-10-02,Bole,Hana,Firfir,4,110.00,Cash
+1029,2026-10-02,Piassa,Dawit,Avocado juice,1,90 birr,cash
+1065,Oct 02 2026,Bole,Hana, Cake,1,70,Bank transfer
+1052,Oct 02 2026,Piassa,Selam,Sambusa,3,30 birr,bank transfer
+1040,2026-10-02,Bole,Abel,SHAI,1,25,Mobile money
+1045,2/10/26,Bole,Abel,Shai,2,25.00,Cash
+1039,2/10/26,Piassa,Dawit, Kitfo,1,400,Cash
+1092,2026-10-03,Bole,Hana,TIBS,2,350,Cash
+1080,2026-10-03,Piassa,Dawit,firfir,1,110,CASH 
+1102,2026-10-03,Piassa,Dawit,spris juice,2,80,Mobile money
+1113,2026-10-03,Bole,Abel,Spris juice,1,80,Mobile money
+1089,2026-10-03,Bole,Abel,Buna,1,40.00,Mobile money
+1084,03-10-2026,Kazanchis,Yonas,Macchiato,2,50,CASH 
+1075,2026-10-03,Bole,Hana,Avocado juice ,1,90,cash
+1078,2026-10-03,Piassa,Dawit,SAMBUSA,2,30,Cash
+1079,3/10/26,Bole,Hana,Firfir,1,110,Mobile money
+1095,3/10/26,Kazanchis,Yonas,Pasta,1,150 birr,cash
+1112,2026-10-03,Kazanchis,Yonas,Firfir,2,110,Cash
+1074,Oct 03 2026,Piassa,Dawit,Tibs,1,350,MOBILE MONEY 
+1127,2026-10-04,Kazanchis,Meron,Buna,1,40,CASH 
+1130,2026-10-04,Kazanchis,Meron,Sambusa,1,30 birr,Mobile money
+1134,2026-10-04,Piassa,Selam,Spris juice,1,80,Mobile money
+1141,2026-10-04,Kazanchis,Meron,Shai,2,25,Cash
+1135,2026-10-04,Kazanchis,Meron,Tibs,1,350,Mobile money
+1145,2026-10-04,Kazanchis,Yonas,AVOCADO JUICE,1,90,Mobile money
+1146,4/10/26,Kazanchis,Yonas,SHIRO,2,120,Cash
+1136,2026-10-04,Kazanchis,Yonas,AVOCADO JUICE,1,90,Mobile money
+1165,2026-10-05,Bole,Hana,Firfir,1,110,Cash
+4389,27/12/26,Bole,Hana,Pasta,2,150,Mobile money
+1188,2026-10-05,Piassa,Dawit,Sambusa,1,30,mobile money
+1164,Oct 05 2026,Kazanchis,Yonas,Cake,2,70,cash
+1190,2026-10-05,Bole,Abel,Buna,1,40,Cash
+1173,2026-10-05,Piassa,Dawit,Buna,1,40,Mobile money
+1169,2026-10-05,Bole,Abel,spris juice,1,80 birr,mobile money
+1187,2026-10-05,Bole,Hana,macchiato,2,50,Mobile money
+1170,2026-10-05,Bole,Hana,Avocado juice,1,90,Cash
+1182,2026-10-05,Bole,Hana,Tibs,2,,Cash
+1213,Oct 06 2026,Bole,Hana,Macchiato ,4,50,Cash
+1216,2026-10-06,Kazanchis,Yonas,Pasta,2,150,MOBILE MONEY 
+1231,2026-10-06,Kazanchis,Meron,pasta,1,150 birr,Bank transfer
+1211,Oct 06 2026,Piassa,Dawit,Shiro,1,120 birr,Cash
+1201,2026-10-06,Bole,Abel,pasta,1,150 birr,Cash
+1209,2026-10-06,Kazanchis,Meron,CAKE,1,70,Mobile money
+1205,06-10-2026,Piassa,Selam,Buna,1,40,Mobile money
+1206,2026-10-06,Kazanchis,Meron,Avocado juice,1,,Mobile money
+1248,2026-10-07,Bole,Hana,Shiro,1,120.00,Mobile money
+1254,Oct 07 2026,Kazanchis,Meron,Sambusa ,2,30,Mobile money
+1267,2026-10-07,Piassa,Selam,Buna ,1,40 birr,cash
+1238,Oct 07 2026,Bole,Abel,Sambusa,1,30,Mobile money
+1268,2026-10-07,Bole,Hana,SPRIS JUICE,1,80,Cash
+1293,Oct 08 2026,Bole,Hana,Macchiato,1,50,MOBILE MONEY 
+1165,2026-10-05,Bole,Hana,Firfir,1,110,Cash
+1282,2026-10-08,Kazanchis,Meron,Firfir,2,110,Cash
+1288,2026-10-08,Bole,Abel,Shai ,1,,Cash
+1277,8/10/26,Kazanchis,Meron,Macchiato,2,,MOBILE MONEY 
+1301,2026-10-08,Bole,Abel,macchiato,2,,Cash
+1284,2026-10-08,Bole,Abel,Spris juice,1,80,Bank transfer
+1318,2026-10-09,Kazanchis,Yonas,Buna,1,40,Cash
+1322,Oct 09 2026,Piassa,Selam,shiro,1,120.00,MOBILE MONEY 
+1315,2026-10-09,Piassa,Selam,shiro,1,120,Mobile money
+1325,9/10/26,Bole,Hana,sambusa,1,30.00,BANK TRANSFER 
+1316,9/10/26,Bole,Abel,SHAI,1,25,CASH 
+1369,Oct 10 2026,Bole,Abel,Sambusa,2,30,Cash
+1376,2026-10-10,Kazanchis,Yonas,Macchiato,2,50,Bank transfer
+1342,2026-10-10,Piassa,Selam,Avocado juice,1,90,Cash
+1385,10/10/26,Kazanchis,Yonas,Shai,3,25 birr,Cash
+1358,2026-10-10,Bole,Abel,Buna,1,40,Mobile money
+1377,Oct 10 2026,Bole,Abel,Shai,1,25,Mobile money
+1372,10/10/26,Bole,Abel,Shiro,2,120 birr,Mobile money
+2926,Nov 19 2026,Piassa,Dawit,Avocado juice ,1,,Bank transfer
+1357,Oct 10 2026,Bole,Hana,Avocado juice,1,90,Bank transfer
+1370,2026-10-10,Piassa,Dawit,Shiro ,1,120 birr,Bank transfer
+1363,2026-10-10,Piassa,Dawit,Firfir,3,110.00,Cash
+1406,11/10/26,Bole,Hana,Cake,3,70,Mobile money
+1391,2026-10-11,Kazanchis,Yonas,buna,3,40,Cash
+1394,2026-10-11,Bole,Hana,Avocado juice,3,90,Mobile money
+1421,2026-10-11,Bole,Abel,Cake,2,,cash
+1424,2026-10-11,Kazanchis,Yonas,Sambusa,1,30,Mobile money
+2569,2026-11-10,Piassa,Dawit,BUNA,2,40,Cash
+1402,2026-10-11,Bole,Hana,Buna ,1,40,cash
+1399,11/10/26,Piassa,Selam,Pasta,2,150,Cash
+1419,2026-10-11,Kazanchis,Yonas,Spris juice,1,80,Cash
+1441,12/10/26,Bole,Hana,Buna,3,40.00,CASH 
+1447,2026-10-12,Bole,Hana,Spris juice,1,80,Cash
+1436,2026-10-12,Kazanchis,Meron,Shiro ,1,120 birr,Mobile money
+1430,2026-10-12,Kazanchis,Meron,Buna ,1,40,Cash
+1455,2026-10-12,Piassa,Selam,Spris juice,1,80,Mobile money
+1456,Oct 12 2026,Piassa,Dawit,Macchiato ,2,50,Mobile money
+1453,12-10-2026,Bole,Hana,Pasta ,1,150,Cash
+1452,12/10/26,Bole,Abel,cake,1,70,Cash
+1479,13-10-2026,Piassa,Selam,Shai,1,25,Cash
+1487,Oct 13 2026,Bole,Abel,Buna,4,40 birr,MOBILE MONEY 
+1472,2026-10-13,Piassa,Selam,Shiro,4,120,CASH 
+1498,2026-10-14,Bole,Hana,Kitfo,2,400.00,Cash
+1499,14/10/26,Piassa,Selam,Sambusa ,2,30,Mobile money
+1518,2026-10-14,Kazanchis,Meron,BUNA,3,40,Mobile money
+1515,Oct 14 2026,Bole,Abel,Buna,1,40,Bank transfer
+1550,2026-10-15,Piassa,Dawit,Spris juice,2,80,CASH 
+1521,2026-10-15,Bole,Abel,Cake ,2,70,cash
+1547,2026-10-15,Bole,Hana,buna,3,40.00,Mobile money
+1548,15/10/26,Kazanchis,Yonas,Avocado juice,1,90,Mobile money
+1552,2026-10-15,Bole,Hana,Shai,1,25,Mobile money
+4417,2026-12-28,Piassa,Selam,sambusa,1,30,Mobile money
+1535,15/10/26,Bole,Hana,Spris juice,1,80.00,cash
+1533,2026-10-15,Piassa,Selam,Sambusa ,4,30,Mobile money
+1551,15-10-2026,Bole,Hana,shiro,3,120,Cash
+1553,2026-10-15,Bole,Hana,PASTA,1,150,Cash
+1568,2026-10-16,Bole,Abel,Buna,1,40,Bank transfer
+1574,16/10/26,Kazanchis,Meron,Firfir ,1,110,Bank transfer
+1576,2026-10-16,Piassa,Selam,TIBS,3,350.00,Cash
+1561,16/10/26,Piassa,Selam,Kitfo,1,400,Mobile money
+1588,2026-10-17,Bole,Abel,CAKE,1,70,Mobile money
+1592,17-10-2026,Bole,Abel,Buna,2,40,Cash
+1589,2026-10-17,Bole,Abel,Tibs,1,350,Cash
+1594,2026-10-17,Piassa,Selam,Avocado juice,4,90.00,Cash
+1584,17-10-2026,Piassa,Selam,BUNA,1,40,Mobile money
+1667,2026-10-18,Bole,Abel,Shiro,2,120,Mobile money
+1620,2026-10-18,Kazanchis,Yonas,Shai,2,25,mobile money
+1658,Oct 18 2026,Kazanchis,Meron, Avocado juice,2,90,Bank transfer
+1634,18/10/26,Piassa,Dawit,KITFO,1,400,CASH 
+1623,18/10/26,Kazanchis,Yonas,Sambusa,1,,Bank transfer
+1649,18-10-2026,Bole,Abel,Pasta ,1,150,Bank transfer
+1665,18/10/26,Bole,Abel,Macchiato ,1,50,Cash
+1647,18/10/26,Bole,Hana,Tibs,1,350,mobile money
+1643,18/10/26,Piassa,Selam,shai,1,25,Mobile money
+1626,2026-10-18,Kazanchis,Yonas,sambusa,1,30.00,Mobile money
+1661,2026-10-18,Piassa,Dawit,Shiro,2,120,Cash
+1640,Oct 18 2026,Bole,Hana,Tibs,2,350,Bank transfer
+1637,2026-10-18,Piassa,Selam,TIBS,3,350,Bank transfer
+1630,2026-10-18,Piassa,Dawit,Pasta,2,150,Mobile money
+1660,18/10/26,Piassa,Selam,Shiro,1,120,Bank transfer
+1622,18/10/26,Bole,Hana,Buna ,1,40 birr,mobile money
+1698,2026-10-19,Bole,Hana,Buna,1,40,Cash
+1676,Oct 19 2026,Kazanchis,Meron,Pasta ,1,150,Cash
+1702,2026-10-19,Bole,Hana,tibs,1,350,Cash
+1681,19/10/26,Kazanchis,Yonas,Shiro,1,120,Mobile money
+1695,2026-10-19,Bole,Abel,BUNA,1,40,Cash
+1692,2026-10-19,Bole,Hana,Macchiato,1,50,Cash
+1686,2026-10-19,Bole,Hana,Buna,1,40,Cash
+1727,2026-10-20,Piassa,Selam,Cake ,1,70 birr,Bank transfer
+1733,20-10-2026,Piassa,Dawit,SHIRO,2,,Cash
+1755,Oct 20 2026,Bole,Hana,Macchiato,3,50.00,cash
+1770,2026-10-21,Bole,Hana,MACCHIATO,1,50,Mobile money
+1774,2026-10-21,Bole,Abel,Firfir,2,110,Mobile money
+1765,21/10/26,Bole,Abel,Macchiato,1,50,Mobile money
+1767,Oct 21 2026,Bole,Hana,Tibs ,1,350.00,Mobile money
+1811,2026-10-22,Kazanchis,Yonas,BUNA,2,40,cash
+1812,Oct 22 2026,Piassa,Selam,Sambusa,1,30,CASH 
+1813,22/10/26,Bole,Hana,Shai,2,25,Cash
+1795,2026-10-22,Piassa,Dawit,Tibs,3,350,Cash
+1799,22/10/26,Bole,Hana,Buna,4,40,Bank transfer
+1800,2026-10-22,Piassa,Selam,buna,1,40,Bank transfer
+1790,Oct 22 2026,Bole,Hana,Shai ,1,25,Cash
+1828,2026-10-23,Piassa,Dawit,shai,1,25.00,Mobile money
+1846,2026-10-23,Kazanchis,Yonas,Sambusa ,1,30.00,BANK TRANSFER 
+1834,2026-10-23,Kazanchis,Meron,Cake ,1,70,Cash
+1824,Oct 23 2026,Kazanchis,Meron,MACCHIATO,1,50 birr,Cash
+1836,23/10/26,Bole,Hana,FIRFIR,2,110 birr,Cash
+1844,Oct 23 2026,Piassa,Dawit,Tibs,2,350,CASH 
+1851,2026-10-23,Bole,Hana,spris juice,2,80,cash
+1839,23-10-2026,Bole,Hana,macchiato,1,50 birr,Cash
+1893,24-10-2026,Piassa,Dawit,Macchiato,1,50.00,Cash
+1887,24-10-2026,Kazanchis,Yonas,firfir,1,110,Mobile money
+1881,24/10/26,Piassa,Selam,macchiato,3,50 birr,Mobile money
+1877,2026-10-24,Bole,Abel,Shai,2,25,Mobile money
+1860,2026-10-24,Bole,Hana,MACCHIATO,3,50,Mobile money
+1870,Oct 24 2026,Piassa,Selam,Shiro ,1,120,Mobile money
+1875,2026-10-24,Piassa,Dawit,tibs,3,350,Cash
+1928,Oct 25 2026,Kazanchis,Meron,Buna,1,,Mobile money
+1898,2026-10-25,Kazanchis,Meron,Buna,4,40.00,Cash
+1918,Oct 25 2026,Kazanchis,Meron,Shiro,3,120 birr,Cash
+1902,2026-10-25,Bole,Abel,buna,1,40 birr,Cash
+1924,25/10/26,Bole,Abel,Cake,1,70,Cash
+1927,2026-10-25,Bole,Hana,shai,1,25,Cash
+1930,2026-10-25,Bole,Abel,Macchiato ,2,50,Cash
+1934,Oct 25 2026,Kazanchis,Meron,Pasta,1,150,Mobile money
+1923,25-10-2026,Bole,Abel,Macchiato,1,50,Cash
+1933,2026-10-25,Bole,Abel,BUNA,1,40,CASH 
+1935,25/10/26,Bole,Abel,Spris juice ,1,80,Cash
+1905,2026-10-25,Kazanchis,Meron,Sambusa,1,30 birr,Mobile money
+1950,26/10/26,Bole,Abel,PASTA,3,150,Mobile money
+1956,Oct 26 2026,Bole,Hana,Spris juice,1,80,cash
+1946,2026-10-26,Piassa,Selam,Shiro,1,120,Cash
+1966,2026-10-26,Kazanchis,Yonas,Sambusa ,1,30,Mobile money
+1955,26-10-2026,Piassa,Dawit,sambusa,1,30,Mobile money
+1964,Oct 26 2026,Bole,Hana,Macchiato,4,50,Mobile money
+1967,Oct 26 2026,Kazanchis,Yonas,Avocado juice,2,90,Mobile money
+1951,26/10/26,Piassa,Dawit,Avocado juice,1,90,Cash
+1982,Oct 27 2026,Kazanchis,Yonas,Shai,1,25 birr,Cash
+1989,2026-10-27,Piassa,Selam,Spris juice,1,80,Cash
+1990,27-10-2026,Kazanchis,Yonas,shai,3,25 birr,Mobile money
+1981,27/10/26,Kazanchis,Yonas,Avocado juice,2,90,Cash
+1979,27-10-2026,Bole,Hana,Shai,2,25,Cash
+1999,2026-10-27,Bole,Hana,Spris juice,3,80,Cash
+2023,2026-10-28,Bole,Hana,AVOCADO JUICE,3,90,Mobile money
+2033,28/10/26,Bole,Abel,TIBS,1,350 birr,mobile money
+2012,28/10/26,Piassa,Selam,Avocado juice,4,,Cash
+2042,Oct 29 2026,Kazanchis,Yonas,Firfir ,4,110,Mobile money
+2068,2026-10-29,Bole,Abel,Macchiato ,1,50,cash
+2058,Oct 29 2026,Kazanchis,Yonas,Shai,1,25,cash
+2073,2026-10-29,Bole,Abel,shai,1,25,Cash
+2105,2026-10-30,Bole,Abel,shai,4,25,Cash
+2106,2026-10-30,Bole,Abel,pasta,1,150,Bank transfer
+2094,2026-10-30,Bole,Abel,Pasta,2,150,Bank transfer
+2095,Oct 30 2026,Bole,Hana,Avocado juice ,2,90 birr,Mobile money
+2083,2026-10-30,Kazanchis,Yonas,buna,1,40,Cash
+2113,2026-10-30,Bole,Hana, Shai,1,25,bank transfer
+2157,2026-10-31,Piassa,Selam,Pasta,1,,Mobile money
+2167,2026-10-31,Bole,Hana,BUNA,1,40,Mobile money
+2153,31/10/26,Kazanchis,Meron,kitfo,2,400.00,Mobile money
+2125,2026-10-31,Bole,Hana,MACCHIATO,1,50,Cash
+2134,2026-10-31,Piassa,Selam,Macchiato ,1,50 birr,Mobile money
+2146,2026-10-31,Bole,Hana,Cake,3,70,Mobile money
+2127,2026-10-31,Piassa,Selam,firfir,2,110,Bank transfer
+2138,31/10/26,Piassa,Selam,FIRFIR,2,110,Mobile money
+2129,2026-10-31,Bole,Hana,Buna,1,40,Cash
+2158,2026-10-31,Bole,Abel,Shai,1,25,Cash
+2176,01-11-2026,Bole,Abel,SAMBUSA,1,30,Mobile money
+2178,2026-11-01,Bole,Abel,Macchiato,1,50,Mobile money
+2204,2026-11-01,Kazanchis,Meron,Kitfo,2,400,CASH 
+2184,2026-11-01,Piassa,Selam,Cake,1,70,Cash
+2183,1/11/26,Kazanchis,Yonas,spris juice,2,80.00,Mobile money
+2169,2026-11-01,Kazanchis,Meron,Buna,4,40,Bank transfer
+2203,2026-11-01,Piassa,Dawit,Sambusa ,3,30,Cash
+2201,1/11/26,Piassa,Dawit,Macchiato,2,50,Bank transfer
+2215,2026-11-02,Kazanchis,Yonas,MACCHIATO,2,50,Cash
+2257,2026-11-03,Piassa,Dawit,Spris juice,1,80,MOBILE MONEY 
+2267,3/11/26,Bole,Hana,BUNA,2,40,Cash
+2253,2026-11-03,Kazanchis,Meron,Shai,2,25,Mobile money
+2239,2026-11-03,Piassa,Selam,SPRIS JUICE,1,80,Mobile money
+2271,2026-11-03,Bole,Abel,CAKE,1,70,Cash
+2240,Nov 03 2026,Bole,Abel,Buna,2,40,Cash
+2250,2026-11-03,Piassa,Dawit,PASTA,1,150 birr,Mobile money
+2297,2026-11-04,Bole,Hana,Avocado juice,1,90,Cash
+2280,Nov 04 2026,Piassa,Selam,avocado juice,2,90,Cash
+2301,Nov 04 2026,Piassa,Selam,Buna,3,40,Mobile money
+2312,4/11/26,Bole,Abel,BUNA,1,40,Bank transfer
+2295,2026-11-04,Piassa,Dawit,Cake,1,70,Cash
+2289,4/11/26,Piassa,Selam,Shai ,1,25,CASH 
+2272,2026-11-04,Piassa,Selam,Sambusa ,1,30.00,Cash
+2284,2026-11-04,Piassa,Dawit,Buna ,1,40,Mobile money
+2325,2026-11-05,Piassa,Dawit,FIRFIR,2,110,Mobile money
+2806,16-11-2026,Bole,Abel,SHAI,2,25,Cash
+2320,Nov 05 2026,Kazanchis,Meron,Shai,1,25,Cash
+1951,26/10/26,Piassa,Dawit,Avocado juice,1,90,Cash
+2327,2026-11-05,Piassa,Selam,Buna,4,40,Cash
+1647,18/10/26,Bole,Hana,Tibs,1,350,mobile money
+2355,Nov 05 2026,Kazanchis,Meron,Shiro,1,120,Cash
+2344,2026-11-05,Bole,Abel,Pasta,1,150.00,Mobile money
+2367,2026-11-06,Kazanchis,Meron,Macchiato ,2,50,Bank transfer
+2357,06-11-2026,Piassa,Dawit,Avocado juice,1,90 birr,Mobile money
+2383,Nov 06 2026,Piassa,Dawit,Avocado juice,1,90,Mobile money
+2366,2026-11-06,Bole,Abel,CAKE,1,70,Mobile money
+2388,2026-11-06,Bole,Abel,MACCHIATO,1,50,Cash
+2445,07-11-2026,Kazanchis,Meron,Tibs,2,350 birr,Cash
+2426,2026-11-07,Piassa,Selam,shiro,1,120,Mobile money
+2423,07-11-2026,Bole,Hana,macchiato,1,,Cash
+2432,07-11-2026,Piassa,Selam,Macchiato,1,50,Mobile money
+2397,7/11/26,Bole,Abel,Firfir,2,110,Cash
+2400,2026-11-07,Kazanchis,Yonas,Tibs,1,350 birr,cash
+2404,2026-11-07,Bole,Hana,Macchiato,2,50,Bank transfer
+2389,7/11/26,Bole,Abel,Avocado juice,1,90,cash
+2418,7/11/26,Piassa,Dawit,Buna,2,40,mobile money
+2439,2026-11-07,Bole,Hana,SPRIS JUICE,1,80.00,Mobile money
+2435,7/11/26,Piassa,Dawit,Spris juice,1,80,Cash
+2487,2026-11-08,Kazanchis,Yonas,Macchiato,2,50,Cash
+2484,2026-11-08,Kazanchis,Meron,Buna,3,40,Cash
+2483,2026-11-08,Piassa,Selam,macchiato,2,50,cash
+2518,2026-11-09,Bole,Abel,Shai,3,25,CASH 
+2511,9/11/26,Bole,Hana,Sambusa,1,30,Cash
+2508,2026-11-09,Bole,Abel,Cake,1,70 birr,Bank transfer
+2493,2026-11-09,Kazanchis,Meron,Buna,2,40,Cash
+2519,Nov 09 2026,Bole,Hana,Pasta,1,150,Cash
+2520,2026-11-09,Bole,Hana,Tibs,1,350,Cash
+2506,9/11/26,Bole,Abel,Sambusa ,1,30,Cash
+2507,9/11/26,Bole,Abel,Macchiato,2,50,Cash
+2569,2026-11-10,Piassa,Dawit,BUNA,2,40,Cash
+2554,2026-11-10,Kazanchis,Meron,Shai,2,25.00,Mobile money
+2535,2026-11-10,Bole,Hana,macchiato,1,50,Cash
+2547,2026-11-10,Piassa,Dawit,macchiato,1,50,Mobile money
+2571,Nov 10 2026,Piassa,Dawit,Pasta,1,150,MOBILE MONEY 
+2573,2026-11-10,Piassa,Selam,MACCHIATO,1,50,MOBILE MONEY 
+2541,2026-11-10,Bole,Hana,Macchiato,1,50,Cash
+2568,10/11/26,Bole,Hana,MACCHIATO,1,50,Mobile money
+2546,2026-11-10,Bole,Abel,Avocado juice,3,90,Mobile money
+2570,2026-11-10,Kazanchis,Meron,Buna,1,40.00,Mobile money
+2591,2026-11-11,Piassa,Dawit,shiro,1,120,Cash
+2580,11/11/26,Bole,Hana,Spris juice,2,80,cash
+2610,2026-11-11,Piassa,Selam,Sambusa,1,30,Mobile money
+2584,11/11/26,Kazanchis,Meron,Sambusa,1,30,Cash
+2590,11/11/26,Piassa,Selam,Tibs,3,350,Mobile money
+2612,Nov 11 2026,Kazanchis,Meron,Macchiato,4,50.00,Cash
+2608,11/11/26,Piassa,Dawit,pasta,3,150,Mobile money
+2619,Nov 12 2026,Bole,Abel,Shai,1,25.00,Cash
+2626,12-11-2026,Bole,Hana,Shiro,1,120,Mobile money
+2638,2026-11-12,Piassa,Selam,Shai,4,25,Cash
+2647,12/11/26,Bole,Hana,Firfir,1,110 birr,cash
+2653,2026-11-13,Bole,Abel,buna,2,40,Mobile money
+2650,2026-11-13,Piassa,Dawit,Macchiato,3,50,Mobile money
+2665,13-11-2026,Bole,Abel,Spris juice,1,80,Mobile money
+2679,13-11-2026,Bole,Hana,Buna,4,40,mobile money
+2668,13/11/26,Bole,Abel,Shiro,4,120,Cash
+2660,Nov 13 2026,Piassa,Dawit,shiro,1,120,Cash
+2716,14/11/26,Bole,Hana,Buna,1,40,MOBILE MONEY 
+2711,2026-11-14,Kazanchis,Yonas,Spris juice,1,80,Cash
+2708,2026-11-14,Bole,Hana,Sambusa,3,30,Mobile money
+2705,Nov 14 2026,Bole,Hana,Macchiato ,2,50,Bank transfer
+2724,2026-11-14,Kazanchis,Meron,Macchiato,2,50,Mobile money
+2695,2026-11-14,Bole,Abel,Macchiato,3,50,Cash
+2722,14/11/26,Kazanchis,Yonas,shiro,3,120,Cash
+2755,2026-11-15,Kazanchis,Meron, Shai,2,25,Cash
+2732,2026-11-15,Kazanchis,Meron,Macchiato,2,50,cash
+2751,15-11-2026,Bole,Abel, Avocado juice,2,90,Cash
+2758,2026-11-15,Bole,Abel,Buna ,4,40,Mobile money
+2778,Nov 15 2026,Bole,Abel,Pasta,1,150,Mobile money
+2771,15/11/26,Bole,Hana,Shiro,1,120,mobile money
+2762,15-11-2026,Bole,Abel,Buna,1,40.00,Mobile money
+2806,16-11-2026,Bole,Abel,SHAI,2,25,Cash
+2790,2026-11-16,Bole,Hana,Macchiato,1,50,Bank transfer
+2789,Nov 16 2026,Kazanchis,Yonas,shai,3,25,Cash
+2792,2026-11-16,Bole,Hana,Shiro,1,120,Mobile money
+2854,Nov 17 2026,Piassa,Dawit,Shai,1,25.00,MOBILE MONEY 
+2832,2026-11-17,Piassa,Selam,Macchiato,3,50 birr,Cash
+2847,Nov 17 2026,Piassa,Dawit, Firfir,1,110,Bank transfer
+2835,2026-11-17,Bole,Abel,Macchiato,2,50,CASH 
+2831,2026-11-17,Bole,Hana,Kitfo,1,400,Mobile money
+2836,2026-11-17,Piassa,Selam,Cake ,4,70,Cash
+2830,Nov 17 2026,Kazanchis,Meron,Avocado juice,3,90,Mobile money
+2828,Nov 17 2026,Bole,Abel,Buna,1,40,Bank transfer
+2851,17/11/26,Bole,Hana,Tibs,1,350,Mobile money
+2882,2026-11-18,Bole,Abel, Sambusa,2,30,Cash
+2881,18-11-2026,Piassa,Selam,Buna,1,40 birr,Cash
+2874,2026-11-18,Bole,Abel,Shai,2,25,Cash
+2891,18/11/26,Bole,Hana,Macchiato,1,50,Mobile money
+2926,Nov 19 2026,Piassa,Dawit,Avocado juice ,1,,Bank transfer
+2894,2026-11-19,Piassa,Selam,cake,1,70,Mobile money
+2904,19/11/26,Kazanchis,Meron,Shiro,4,120,Mobile money
+2938,2026-11-20,Piassa,Selam,Macchiato,1,50 birr,Cash
+2942,20/11/26,Kazanchis,Yonas,Sambusa,2,30,Bank transfer
+2960,20/11/26,Piassa,Selam,Buna,1,40,Mobile money
+2937,20/11/26,Piassa,Selam,BUNA,1,40,mobile money
+2951,20-11-2026,Kazanchis,Meron,MACCHIATO,2,50,Mobile money
+2952,2026-11-20,Piassa,Dawit,Cake,1,70,Mobile money
+2955,2026-11-20,Bole,Abel,Tibs,1,,Cash
+2980,Nov 21 2026,Bole,Hana,Kitfo,3,400,Cash
+2976,2026-11-21,Piassa,Dawit,buna,2,40,Cash
+3007,Nov 21 2026,Piassa,Dawit,TIBS,3,350,cash
+2970,Nov 21 2026,Kazanchis,Yonas,Macchiato,1,50,Bank transfer
+3034,22/11/26,Kazanchis,Yonas,Buna,2,40 birr,Bank transfer
+3029,22/11/26,Bole,Abel,buna,1,40,mobile money
+1113,2026-10-03,Bole,Abel,Spris juice,1,80,Mobile money
+3064,22-11-2026,Piassa,Dawit,shiro,1,120,Mobile money
+3047,2026-11-22,Bole,Hana,Buna,1,40 birr,Cash
+3033,2026-11-22,Piassa,Selam,macchiato,1,50.00,CASH 
+3049,2026-11-22,Bole,Abel,Firfir,1,110,bank transfer
+3068,2026-11-22,Piassa,Selam,MACCHIATO,3,50,Mobile money
+3061,22/11/26,Kazanchis,Meron,Firfir,1,110,Cash
+3037,22/11/26,Bole,Hana,AVOCADO JUICE,1,90 birr,Mobile money
+3066,22/11/26,Piassa,Selam,Firfir,2,110,Cash
+4150,Dec 21 2026,Bole,Hana,SPRIS JUICE,1,80 birr,Bank transfer
+3023,22-11-2026,Piassa,Selam,Macchiato ,4,50,Mobile money
+3027,22-11-2026,Kazanchis,Meron,Buna,1,40.00,Cash
+3077,23/11/26,Piassa,Selam,SAMBUSA,1,30,bank transfer
+3078,2026-11-23,Bole,Hana,KITFO,1,400,Mobile money
+3076,23/11/26,Bole,Abel,Buna,1,40,Mobile money
+3074,2026-11-23,Piassa,Selam,Shai,1,25,Cash
+3085,2026-11-23,Kazanchis,Meron,tibs,1,350,Cash
+3079,23-11-2026,Bole,Abel,Shai,1,25,Bank transfer
+3116,2026-11-24,Bole,Abel,SHAI,2,25,cash
+1535,15/10/26,Bole,Hana,Spris juice,1,80.00,cash
+3113,2026-11-24,Bole,Abel,Firfir,2,110,Cash
+3103,Nov 24 2026,Kazanchis,Meron,Shiro,2,120,Cash
+3104,24/11/26,Piassa,Dawit,Shai,4,25,Mobile money
+3146,2026-11-25,Bole,Abel,Cake,1,70,BANK TRANSFER 
+3145,2026-11-25,Bole,Abel,Macchiato,3,50 birr,CASH 
+3138,Nov 25 2026,Kazanchis,Meron,PASTA,3,150,Cash
+3140,2026-11-25,Bole,Hana,Buna,4,40,Cash
+3159,2026-11-25,Piassa,Selam,Macchiato,3,50,Mobile money
+3168,2026-11-25,Bole,Abel,Buna,1,40,Cash
+3203,2026-11-26,Piassa,Selam,Shai,3,25,Cash
+3195,26/11/26,Piassa,Dawit,Macchiato ,1,50,mobile money
+3192,2026-11-26,Piassa,Dawit,Buna,1,40 birr,cash
+3201,2026-11-26,Kazanchis,Yonas,Buna,4,40,Cash
+3179,2026-11-26,Kazanchis,Yonas,Avocado juice ,1,90,Cash
+3190,2026-11-26,Kazanchis,Meron,Firfir,4,110,cash
+3224,27/11/26,Kazanchis,Yonas,Avocado juice,1,90,Mobile money
+3225,Nov 27 2026,Bole,Abel,Avocado juice,1,90,Mobile money
+3218,27/11/26,Piassa,Selam, Buna,1,40,Bank transfer
+3219,Nov 27 2026,Kazanchis,Yonas,Shiro,1,120,CASH 
+3222,2026-11-27,Kazanchis,Meron,Tibs,1,350,Mobile money
+3229,27/11/26,Bole,Hana,Firfir,1,110,Cash
+3206,2026-11-27,Piassa,Selam,Buna,3,40,Mobile money
+3263,28-11-2026,Kazanchis,Yonas,Macchiato,1,,Mobile money
+3276,2026-11-28,Bole,Hana,BUNA,2,40,cash
+3279,28-11-2026,Bole,Hana,Macchiato,2,50 birr,Cash
+3241,2026-11-28,Kazanchis,Meron,Macchiato,3,50 birr,Mobile money
+3238,28/11/26,Kazanchis,Meron,Shiro ,2,120,Cash
+3270,2026-11-28,Kazanchis,Yonas,Firfir,2,110 birr,cash
+3242,Nov 28 2026,Piassa,Selam,Kitfo,3,400,Cash
+3256,2026-11-28,Bole,Abel,SAMBUSA,1,30,Mobile money
+3284,2026-11-28,Kazanchis,Yonas,Sambusa,1,30,Cash
+3237,2026-11-28,Bole,Abel,Shai ,2,25,Cash
+3282,28/11/26,Bole,Abel,Avocado juice ,3,90,mobile money
+3258,28/11/26,Bole,Hana,Shai,1,25,Cash
+3278,2026-11-28,Bole,Abel,Buna,1,40,Mobile money
+3301,2026-11-29,Bole,Abel,Firfir,1,110,Cash
+3300,2026-11-29,Bole,Hana,Avocado juice,2,90,CASH 
+3324,2026-11-29,Bole,Abel,Avocado juice,2,,Bank transfer
+3291,2026-11-29,Bole,Abel,PASTA,3,150.00,Cash
+3310,29/11/26,Piassa,Dawit,Buna,2,40,Mobile money
+3317,2026-11-29,Bole,Abel,Macchiato,1,50,cash
+3299,29-11-2026,Bole,Hana,tibs,1,350,Cash
+3315,2026-11-29,Bole,Hana,Kitfo,3,400,mobile money
+3322,2026-11-29,Kazanchis,Yonas,Buna ,2,40,Bank transfer
+3357,2026-11-30,Piassa,Dawit,Buna,3,40.00,Mobile money
+3376,2026-12-01,Bole,Abel, Shai,1,25,Mobile money
+3398,01-12-2026,Kazanchis,Yonas,SAMBUSA,3,30,Cash
+3370,1/12/26,Piassa,Selam,macchiato,1,50,Mobile money
+3374,1/12/26,Kazanchis,Yonas,Avocado juice,2,90 birr,Cash
+3390,1/12/26,Bole,Abel,Shiro,2,120,Mobile money
+3451,2026-12-02,Piassa,Selam,Buna,1,40.00,Bank transfer
+3424,2/12/26,Kazanchis,Yonas,Spris juice,1,80,Mobile money
+3447,Dec 02 2026,Bole,Hana,Firfir ,2,110 birr,MOBILE MONEY 
+3444,2026-12-02,Bole,Hana, Spris juice,1,80,Cash
+3417,02-12-2026,Kazanchis,Meron,Macchiato,4,50,Mobile money
+3447,Dec 02 2026,Bole,Hana,Firfir ,2,110 birr,MOBILE MONEY 
+3435,2026-12-02,Bole,Abel,MACCHIATO,2,50,Cash
+3423,2026-12-02,Kazanchis,Yonas,spris juice,3,80,Cash
+3421,2/12/26,Bole,Hana,Buna,2,40,CASH 
+3442,Dec 02 2026,Bole,Abel,Buna,2,40.00,Mobile money
+3448,2026-12-02,Kazanchis,Meron,Avocado juice,1,90.00,Cash
+3414,2026-12-02,Bole,Abel,buna,1,40.00,Cash
+3491,3/12/26,Piassa,Dawit,avocado juice,1,90 birr,Cash
+3486,Dec 03 2026,Bole,Abel,macchiato,2,50,Cash
+3494,4/12/26,Bole,Abel,Tibs,4,350,Cash
+3522,Dec 04 2026,Piassa,Dawit,Buna,3,40,Cash
+3502,2026-12-04,Bole,Hana,Shiro,1,120,Mobile money
+3550,2026-12-05,Bole,Abel,Shai,1,25,Cash
+3562,2026-12-05,Bole,Abel,Kitfo,3,400,CASH 
+3525,2026-12-05,Kazanchis,Meron,avocado juice,1,90,Cash
+3553,2026-12-05,Bole,Hana, Sambusa,2,30 birr,Mobile money
+3535,5/12/26,Kazanchis,Yonas,AVOCADO JUICE,1,90,Mobile money
+3581,2026-12-06,Bole,Hana, Firfir,1,110,mobile money
+3588,2026-12-06,Piassa,Dawit,shai,1,25,Mobile money
+3585,2026-12-06,Piassa,Selam,firfir,1,110,Cash
+3607,06-12-2026,Kazanchis,Meron,Shiro,1,120,Cash
+3587,2026-12-06,Kazanchis,Meron,Sambusa,1,30,Mobile money
+3578,6/12/26,Piassa,Dawit,Firfir ,1,110,Cash
+3602,06-12-2026,Bole,Abel,pasta,1,150,Mobile money
+3599,2026-12-06,Kazanchis,Yonas,Shiro,2,120 birr,Cash
+3605,2026-12-06,Bole,Hana,SPRIS JUICE,1,80,Mobile money
+3621,2026-12-07,Bole,Hana,Buna,1,40,cash
+3615,2026-12-07,Bole,Abel,Sambusa ,1,30,Cash
+3635,2026-12-07,Bole,Hana,Firfir,1,110,Mobile money
+3617,2026-12-07,Bole,Hana,Firfir,2,110,MOBILE MONEY 
+3616,2026-12-07,Piassa,Dawit,buna,1,,Cash
+3618,2026-12-07,Bole,Abel,Sambusa,3,30,Cash
+3644,2026-12-07,Kazanchis,Meron,Spris juice,2,80,mobile money
+3648,8/12/26,Kazanchis,Yonas,buna,2,40,Mobile money
+3674,2026-12-08,Bole,Hana,Buna,1,40,Cash
+3672,08-12-2026,Bole,Hana,Avocado juice,1,90,Cash
+3668,08-12-2026,Bole,Hana,Macchiato,1,50,Cash
+3660,8/12/26,Kazanchis,Yonas,spris juice,1,80,Mobile money
+3673,2026-12-08,Bole,Hana,Buna,1,40 birr,Bank transfer
+3683,2026-12-08,Bole,Hana,Spris juice,1,80,CASH 
+3692,2026-12-09,Kazanchis,Yonas,BUNA,3,40 birr,Mobile money
+3718,2026-12-09,Kazanchis,Yonas,Sambusa,3,30,Cash
+3719,Dec 09 2026,Bole,Abel, Spris juice,1,80,Mobile money
+3717,2026-12-09,Piassa,Selam,SHIRO,3,120,CASH 
+3701,9/12/26,Kazanchis,Meron,Spris juice,1,80,Cash
+3699,9/12/26,Kazanchis,Yonas,Tibs,1,350,Cash
+3706,2026-12-09,Piassa,Dawit,SHIRO,1,120.00,Mobile money
+3694,09-12-2026,Bole,Abel,Spris juice,1,80,Mobile money
+3690,Dec 09 2026,Bole,Abel,Shai,2,25,MOBILE MONEY 
+3698,9/12/26,Bole,Hana,Shai ,1,25.00,Mobile money
+3751,2026-12-10,Piassa,Dawit,Avocado juice,1,90,Cash
+3745,Dec 10 2026,Bole,Hana,Avocado juice,1,90,Mobile money
+3730,10-12-2026,Kazanchis,Meron,Tibs ,4,350,Cash
+3737,Dec 10 2026,Bole,Abel,Buna ,4,40,Mobile money
+3741,2026-12-10,Bole,Hana,Avocado juice ,1,90,Bank transfer
+3728,2026-12-10,Bole,Abel,Macchiato,2,,Mobile money
+3759,Dec 10 2026,Piassa,Dawit,buna,2,40.00,Cash
+3771,2026-12-11,Kazanchis,Yonas,Tibs ,4,350,Cash
+3783,Dec 11 2026,Kazanchis,Yonas,Shai,2,25,Mobile money
+3785,Dec 11 2026,Bole,Hana, Macchiato,3,50,Cash
+1846,2026-10-23,Kazanchis,Yonas,Sambusa ,1,30.00,BANK TRANSFER 
+3773,11-12-2026,Piassa,Selam,Firfir,1,,Cash
+3775,11/12/26,Piassa,Selam,Macchiato,2,50,Cash
+3804,Dec 12 2026,Bole,Abel, Buna,1,40,Bank transfer
+3851,2026-12-12,Piassa,Dawit,Sambusa,2,30,Cash
+3834,2026-12-12,Bole,Hana,shai,1,25,Cash
+3841,2026-12-12,Bole,Abel,Macchiato,1,50,Cash
+3825,12/12/26,Bole,Hana,Avocado juice,2,90,cash
+3819,12/12/26,Piassa,Selam,buna,1,,Cash
+3831,2026-12-12,Kazanchis,Meron,Shai,3,25,Cash
+2508,2026-11-09,Bole,Abel,Cake,1,70 birr,Bank transfer
+3839,2026-12-12,Bole,Hana,Tibs,1,350,Mobile money
+3843,12/12/26,Bole,Abel,Buna,2,40,Mobile money
+3820,12/12/26,Bole,Hana,shiro,2,120,Cash
+3823,2026-12-12,Kazanchis,Meron,Buna,1,40,Cash
+3813,Dec 12 2026,Bole,Abel,Spris juice,1,80 birr,Cash
+3827,Dec 12 2026,Kazanchis,Meron,Firfir,1,110,Cash
+3850,2026-12-12,Bole,Abel,Shiro,1,120,Cash
+3883,2026-12-13,Bole,Hana,Buna,1,40,Bank transfer
+3873,2026-12-13,Bole,Hana,Shai,1,25,CASH 
+3870,2026-12-13,Piassa,Dawit,macchiato,1,50,Mobile money
+3916,2026-12-14,Bole,Abel,spris juice,2,80,Bank transfer
+3911,2026-12-14,Bole,Hana,BUNA,1,40,Mobile money
+3904,14-12-2026,Kazanchis,Meron,Buna,2,40,Mobile money
+3935,2026-12-14,Piassa,Selam,Buna,2,40,mobile money
+3898,14-12-2026,Bole,Hana,shai,2,,Mobile money
+3937,2026-12-14,Bole,Abel,firfir,2,110,Cash
+3899,2026-12-14,Piassa,Dawit,Shiro,3,120,Mobile money
+3959,Dec 15 2026,Kazanchis,Yonas,Kitfo,4,,Bank transfer
+3960,15/12/26,Bole,Abel,Sambusa,3,30,Cash
+3942,Dec 15 2026,Kazanchis,Meron,Buna,2,40,Cash
+3957,Dec 15 2026,Bole,Abel,CAKE,2,70,Cash
+3963,2026-12-15,Piassa,Dawit,SHAI,1,25,mobile money
+3986,2026-12-16,Kazanchis,Yonas,Macchiato,3,50,Cash
+3990,2026-12-16,Bole,Hana,MACCHIATO,3,50,Bank transfer
+3972,16-12-2026,Kazanchis,Yonas,Firfir ,1,110 birr,mobile money
+3991,2026-12-16,Piassa,Dawit,Cake ,1,70,Cash
+3999,16/12/26,Bole,Hana,SHAI,1,25,CASH 
+3977,2026-12-16,Piassa,Dawit,pasta,4,150,Cash
+3984,2026-12-16,Piassa,Selam,buna,1,40,Cash
+4010,2026-12-17,Bole,Abel,SAMBUSA,1,30,Cash
+4016,17/12/26,Kazanchis,Meron,Tibs,3,350,cash
+4002,2026-12-17,Kazanchis,Meron,Macchiato,4,50,Bank transfer
+4017,Dec 17 2026,Bole,Abel,Kitfo ,1,400,Mobile money
+4034,Dec 18 2026,Kazanchis,Yonas,SHAI,1,25,MOBILE MONEY 
+4028,2026-12-18,Piassa,Dawit,Shai,2,25,Mobile money
+4037,Dec 18 2026,Kazanchis,Meron,MACCHIATO,1,50 birr,Mobile money
+4031,2026-12-18,Kazanchis,Yonas,Cake,1,70,Bank transfer
+4038,2026-12-18,Bole,Hana,Macchiato,1,50,Cash
+4030,2026-12-18,Kazanchis,Meron,Sambusa,1,30,Cash
+4082,19/12/26,Kazanchis,Meron,Buna,2,40 birr,Mobile money
+4076,Dec 19 2026,Piassa,Dawit,Tibs,2,350,Cash
+4087,19/12/26,Bole,Abel,MACCHIATO,2,,cash
+4055,19-12-2026,Kazanchis,Yonas,buna,1,40 birr,Cash
+4085,19/12/26,Kazanchis,Meron,Tibs,1,350,Mobile money
+4075,19-12-2026,Bole,Hana,Shiro,1,120,Mobile money
+4072,2026-12-19,Bole,Abel,Avocado juice,1,90,Mobile money
+4062,19-12-2026,Bole,Abel,Avocado juice,1,90.00,Cash
+4061,Dec 19 2026,Piassa,Selam,Macchiato,1,,Cash
+4128,2026-12-20,Kazanchis,Meron,MACCHIATO,1,50,Cash
+4138,20/12/26,Kazanchis,Yonas,Buna ,1,40 birr,Mobile money
+4131,20/12/26,Bole,Abel,Macchiato,1,50,mobile money
+4097,2026-12-20,Kazanchis,Yonas,Macchiato,1,50,Mobile money
+4101,2026-12-20,Kazanchis,Meron,Sambusa,1,30,mobile money
+4154,2026-12-21,Kazanchis,Yonas,Sambusa,1,,Mobile money
+4150,Dec 21 2026,Bole,Hana,SPRIS JUICE,1,80 birr,Bank transfer
+4141,21/12/26,Bole,Hana,Cake,2,70,Bank transfer
+4167,2026-12-21,Kazanchis,Yonas,Firfir,1,110,Mobile money
+4157,21/12/26,Bole,Abel,Buna,3,,Mobile money
+4148,Dec 21 2026,Kazanchis,Meron,Tibs,1,350,Cash
+4190,2026-12-22,Kazanchis,Yonas,Macchiato,2,50,cash
+4176,22/12/26,Bole,Hana,Shiro,2,120 birr,Bank transfer
+4183,22-12-2026,Piassa,Selam,Shiro,4,120,Cash
+4197,2026-12-22,Piassa,Selam,Firfir ,3,110 birr,Cash
+4224,2026-12-23,Piassa,Dawit,Pasta,1,150,Cash
+4210,23/12/26,Bole,Abel,Cake,3,70,Mobile money
+4215,Dec 23 2026,Kazanchis,Yonas,MACCHIATO,2,50,Mobile money
+4222,2026-12-23,Piassa,Selam,buna,1,40,Cash
+4230,2026-12-23,Kazanchis,Meron,Buna,2,40,Mobile money
+4221,23/12/26,Piassa,Dawit,Avocado juice,1,90,MOBILE MONEY 
+4229,2026-12-23,Piassa,Dawit,Avocado juice,3,90,Cash
+4258,2026-12-24,Kazanchis,Yonas,Buna,1,40,Cash
+4265,2026-12-24,Piassa,Dawit,Buna,1,40,Cash
+4255,24/12/26,Bole,Hana,Buna,2,40,Cash
+4277,2026-12-24,Bole,Hana,TIBS,1,350,Cash
+4282,2026-12-25,Bole,Abel,buna,3,40,CASH 
+4304,Dec 25 2026,Piassa,Dawit,Sambusa,1,30,cash
+4305,25/12/26,Piassa,Dawit,Firfir ,2,110 birr,Cash
+4300,Dec 25 2026,Piassa,Selam,Buna,2,40,Mobile money
+4293,2026-12-25,Bole,Abel,buna,2,40,mobile money
+4344,Dec 26 2026,Piassa,Dawit,Kitfo,1,400,cash
+4320,2026-12-26,Kazanchis,Meron,Pasta,2,150,cash
+4346,2026-12-26,Bole,Abel,sambusa,2,,Mobile money
+4339,Dec 26 2026,Bole,Abel,SHAI,2,25,Mobile money
+4367,27/12/26,Bole,Abel,Spris juice,2,80 birr,Cash
+4397,Dec 27 2026,Bole,Hana,Firfir ,3,110,MOBILE MONEY 
+4406,2026-12-27,Bole,Hana,Shiro,3,120,Mobile money
+4381,Dec 27 2026,Kazanchis,Yonas,Spris juice ,1,80,Cash
+4400,27/12/26,Bole,Abel,Pasta,1,150,Cash
+4395,2026-12-27,Piassa,Dawit,Shiro,1,120,Cash
+4366,2026-12-27,Bole,Abel,SHIRO,1,120,Bank transfer
+4389,27/12/26,Bole,Hana,Pasta,2,150,Mobile money
+4437,28/12/26,Bole,Abel,Shai,1,25,bank transfer
+4418,28-12-2026,Kazanchis,Meron,Kitfo,1,400,Mobile money
+4442,2026-12-28,Kazanchis,Meron,buna,2,40,Mobile money
+4419,2026-12-28,Kazanchis,Yonas,Spris juice ,2,80,Bank transfer
+4448,Dec 28 2026,Bole,Abel,Avocado juice,1,90 birr,cash
+4416,2026-12-28,Kazanchis,Yonas,Kitfo,1,400 birr,Mobile money
+4417,2026-12-28,Piassa,Selam,sambusa,1,30,Mobile money
+4469,29-12-2026,Bole,Abel,Shiro,2,120,Cash
+4474,29-12-2026,Kazanchis,Yonas,Avocado juice,1,90,Mobile money
+4456,2026-12-29,Bole,Abel,Macchiato,1,50,Mobile money
+4470,29-12-2026,Piassa,Selam,Spris juice,1,80,Mobile money
+4478,2026-12-30,Bole,Abel,Pasta,2,150,Cash
+4503,2026-12-30,Kazanchis,Yonas,Buna,1,40,Cash
+4497,2026-12-30,Piassa,Dawit,macchiato,2,50,Mobile money
+4487,30/12/26,Bole,Hana,Sambusa,2,30,Cash
+4481,30/12/26,Piassa,Selam,Macchiato,1,50,Cash
+4494,30/12/26,Bole,Hana,Buna,1,40.00,Mobile money
+4533,2026-12-31,Kazanchis,Meron,Spris juice,1,80.00,Cash
+4534,2026-12-31,Kazanchis,Yonas,Buna,1,40,mobile money
+4512,2026-12-31,Piassa,Dawit,Cake,2,70 birr,Mobile money
+4529,31/12/26,Bole,Abel,buna,1,40,Mobile money
+4530,2026-12-31,Bole,Abel,Kitfo,1,400,Cash
