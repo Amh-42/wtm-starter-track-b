@@ -50,9 +50,10 @@ PROOF.md · AGENTS.md
 |---|---|
 | 1–2 | Cleaning, pivots, a KPI tree for the café |
 | 3–6 | 100+ SQL queries, then joins, window functions and a clean model |
-| 7–8 | Your first live dashboard |
-| 9–16 | Python, statistics, cohorts, forecasts, a tested pipeline |
-| 17–21 | Swap in a real business's data for your capstone |
+| 7–8 | SQL reports and your Gate 2 project |
+| 9–14 | Pandas, NumPy, Seaborn/Plotly, then Looker Studio and Power BI dashboards |
+| 15–16 | The data layer of a cross-track triad product |
+| 17–21 | Swap in an open dataset for the hackathon |
 
 ## The rules
 
@@ -64,5 +65,5 @@ PROOF.md · AGENTS.md
 <br>
 <img src="assets/mark.svg" alt="" width="40">
 <br>
-<sub>Women Techmakers Ethiopia · Talent Roadmap 2027 · Build · Ship · Show</sub>
+<sub>WTM Ethiopia × GDGoC BITS College · Talent Roadmap 2027 · Build · Ship · Show</sub>
 </div>
